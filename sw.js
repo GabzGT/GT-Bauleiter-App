@@ -1,9 +1,9 @@
 /* Offline-Unterstützung: App-Dateien werden beim ersten Öffnen gespeichert.
    Bei jeder neuen Version die Nummer in CACHE erhöhen. */
-const CACHE = 'bauleiter-app-v1.1.0';
+const CACHE = 'bauleiter-app-v2.0.0';
 const SHELL = [
-  './', 'index.html', 'buero.html', 'js/buero.js', 'manifest.webmanifest', 'css/app.css',
-  'js/db.js', 'js/bom.js', 'js/ocr.js', 'js/app.js',
+  './', 'index.html', 'manifest.webmanifest', 'css/app.css',
+  'js/db.js', 'js/bom.js', 'js/cloud.js', 'js/ocr.js', 'js/app.js',
   'vendor/fflate.js', 'vendor/tesseract/tesseract.min.js', 'vendor/tesseract/worker.min.js',
   'icons/logo.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png',
 ];

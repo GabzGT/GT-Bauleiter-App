@@ -7,45 +7,26 @@
     "Sabrina"
   ],
   "projekte": [
-    {
-      "name": "Projekt 1",
-      "bom": ""
-    },
-    {
-      "name": "Projekt 2",
-      "bom": ""
-    },
-    {
-      "name": "Projekt 3",
-      "bom": ""
-    },
-    {
-      "name": "Projekt 4",
-      "bom": ""
-    },
-    {
-      "name": "Projekt 5",
-      "bom": ""
-    },
-    {
-      "name": "Projekt 6",
-      "bom": ""
-    },
-    {
-      "name": "Projekt 7",
-      "bom": ""
-    },
-    {
-      "name": "Projekt 8",
-      "bom": ""
-    },
-    {
-      "name": "Projekt 9",
-      "bom": ""
-    },
-    {
-      "name": "Projekt 10",
-      "bom": ""
-    }
-  ]
+    "Krumbach II",
+    "Ragow",
+    "Ladbergen",
+    "Groß Laasch BESS",
+    "Bad Zwischenahn",
+    "Schmidthachenbach",
+    "Weierhof (Bodmann)",
+    "Jünkerath 2",
+    "Jünkerath 3",
+    "Badem II",
+    "Waldeck + BESS",
+    "Wilsecker II",
+    "Orsfeld II",
+    "Sülte BESS",
+    "BAB60 BESS",
+    "Kaisborstel + BESS",
+    "Euskirchen Wißkirchen"
+  ],
+  "cloud": {
+    "url": "",
+    "key": ""
+  }
 }
