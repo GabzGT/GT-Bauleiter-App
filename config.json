@@ -1,0 +1,51 @@
+{
+  "bauleiter": [
+    "Florian",
+    "Ben",
+    "Reza",
+    "Farouk",
+    "Sabrina"
+  ],
+  "projekte": [
+    {
+      "name": "Projekt 1",
+      "bom": ""
+    },
+    {
+      "name": "Projekt 2",
+      "bom": ""
+    },
+    {
+      "name": "Projekt 3",
+      "bom": ""
+    },
+    {
+      "name": "Projekt 4",
+      "bom": ""
+    },
+    {
+      "name": "Projekt 5",
+      "bom": ""
+    },
+    {
+      "name": "Projekt 6",
+      "bom": ""
+    },
+    {
+      "name": "Projekt 7",
+      "bom": ""
+    },
+    {
+      "name": "Projekt 8",
+      "bom": ""
+    },
+    {
+      "name": "Projekt 9",
+      "bom": ""
+    },
+    {
+      "name": "Projekt 10",
+      "bom": ""
+    }
+  ]
+}
